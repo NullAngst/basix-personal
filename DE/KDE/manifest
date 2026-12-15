@@ -37,9 +37,9 @@
 # mapped to Basix names, then checked against every CMakeLists.txt of the
 # tagged sources for REQUIRED entries. Patches live in DE/KDE/patches/<pkg>/.
 
-set frameworks 6.32.0
-set plasma 6.8.3
-set gear 26.08.3
+set frameworks 6.33.0
+set plasma 6.8.4
+set gear 26.12.0
 set qt 6.12.1
 
 # ---- Qt 6 ------------------------------------------------------------------
@@ -212,7 +212,7 @@ end
 
 pkg kirigami-addons
   set standalone
-  version 1.16.1
+  version 1.16.2
   url https://download.kde.org/stable/kirigami-addons/kirigami-addons-${version}.tar.xz
   watch kde-flat https://download.kde.org/stable/kirigami-addons/
   home https://invent.kde.org/libraries/kirigami-addons
@@ -220,7 +220,7 @@ pkg kirigami-addons
   license BSD-2-Clause, BSD-3-Clause, CC-BY-SA-4.0, CC0-1.0, GPL-2.0-or-later, LGPL-2.0-only, LGPL-2.0-or-later, LGPL-2.1-only, LGPL-2.1-or-later, LGPL-3.0-only, MIT
   depends kcolorscheme kglobalaccel kguiaddons ki18n kiconthemes qt6-declarative qt6-multimedia
   docs no
-  checksum b8a9c3f3d003ae06bb5747ed928fbc5e5d3edb884d9a75ebe60077c2fbf7d2db
+  checksum 5160f302528a0362157b72ae2c519ee154aa25029fc1375d46ce3acc3059907a
 end
 
 pkg kquickimageeditor
@@ -314,7 +314,7 @@ pkg attica
   depends qt6-base
   make qt6-tools
   docs no
-  checksum 57bba912b9d47987ecc9921cac8b7a29c675c15f3c78039c466b7adc43acc4ab
+  checksum 2a2e38db8e8bf34311f76476635f1bca8c1b42b31003908646bab7f7853a2209
 end
 
 pkg baloo
@@ -324,7 +324,7 @@ pkg baloo
   license BSD-3-Clause, CC0-1.0, GPL-2.0-only, GPL-2.0-or-later, GPL-3.0-only, LGPL-2.0-or-later, LGPL-2.1-only, LGPL-2.1-or-later, LGPL-3.0-only, bzip2-1.0.6
   depends kbookmarks kcompletion kconfig kcoreaddons kcrash kdbusaddons kfilemetadata ki18n kidletime kio kjobwidgets kservice lmdb qt6-base qt6-declarative solid
   docs no
-  checksum acf9d3f1ed53255c1103f3775e91b04e2b50f29b65502d48444d0bdae2868136
+  checksum a9e245efd5e85398f6c4c922bd4efc18902b7923335154447a4635f1775ed888
 end
 
 pkg breeze-icons
@@ -336,7 +336,7 @@ pkg breeze-icons
   make python
   args -DBINARY_ICONS_RESOURCE=ON -DWITH_ICON_GENERATION=OFF
   docs no
-  checksum d2a633718793902767fb9f65ad1bc2c590738cf42a75c46628c03b5211dc7b5d
+  checksum fea6d23668b31dece9e89e5f92f07cb6c749d75363d66f16aa6d0f786035d84c
 end
 
 pkg extra-cmake-modules
@@ -346,7 +346,7 @@ pkg extra-cmake-modules
   license BSD-2-Clause, BSD-3-Clause, CC0-1.0, MIT
   make qt6-tools
   docs no
-  checksum e58ab50ac508d1f03f55081230e1010cfdd662e6c6ad28139acdc9a61c9660cb
+  checksum 1bb5012db9cdba152201a949f3486387f965f72d02a54c75eb0b8fc7a59e9796
 end
 
 pkg frameworkintegration
@@ -356,7 +356,7 @@ pkg frameworkintegration
   license CC0-1.0, LGPL-2.0-only, LGPL-2.0-or-later, LGPL-3.0-only
   depends appstream kcolorscheme kconfig kconfigwidgets ki18n kiconthemes knewstuff knotifications kpackage kwidgetsaddons qt6-base
   docs no
-  checksum a828dc46c66b9fcf09b934c787077eebe110690204e7f51ee813a4b76112e342
+  checksum 4b1a85e3640c50e675035b9d71f0150e173093a9dd747ab657c2394cf0c99402
 end
 
 pkg karchive
@@ -367,7 +367,7 @@ pkg karchive
   depends bzip2 qt6-base xz zlib
   make qt6-tools
   docs no
-  checksum 5c16fc749e34b491faf5146a0fdb6757a402ed6385b2154a7e8917bb067818ce
+  checksum 0284fb3ba41ab7b7b7d2016ceaed13edf49c25832a7157d8fe751ce057a2bc5b
 end
 
 pkg kauth
@@ -378,7 +378,7 @@ pkg kauth
   depends kcoreaddons kwindowsystem polkit-qt6 qt6-base
   make qt6-tools
   docs no
-  checksum aa9488dd275d10c0fc9f3f151d85b6802cc8ff5183479aa60de99bad93f14eef
+  checksum a782689255e059cced1780dda5169dfb25f07ed158214f83d67927f55db0caca
 end
 
 pkg kbookmarks
@@ -389,7 +389,7 @@ pkg kbookmarks
   depends kcodecs kconfig kconfigwidgets kcoreaddons kwidgetsaddons kxmlgui qt6-base
   make qt6-tools
   docs no
-  checksum 81333460724492c30c5bef64d12a04e1906b106dcc1dad3deac81208f3435dbd
+  checksum b0344e165ce8b508e14fad5c57806e244a5923e4398a85c2aa3384feb235bea0
 end
 
 pkg kcalendarcore
@@ -400,7 +400,7 @@ pkg kcalendarcore
   depends libical qt6-base qt6-declarative
   make python qt6-tools
   docs no
-  checksum ec0d0c83f8f91620e3a130822fa09fc832478ff4b3c909aa36ae9b5bea9269b3
+  checksum a68f3aac976f3e913e60fadd6213758526845d1e3c865960a881431fbce79ed0
 end
 
 pkg kcmutils
@@ -411,7 +411,7 @@ pkg kcmutils
   depends kconfigwidgets kcoreaddons kdeclarative kguiaddons ki18n kiconthemes kio kitemviews kservice kwidgetsaddons kxmlgui qt6-base qt6-declarative
   make qt6-tools
   docs no
-  checksum c01db7ded946d635c763a0b773f3d19b05e3a847021c1f3313085fddea42b3e3
+  checksum 95f67d090074d42305be6e8f125b929cd2dcc69bafc762cb4c766be55ce3a8e7
 end
 
 pkg kcodecs
@@ -422,7 +422,7 @@ pkg kcodecs
   depends qt6-base
   make qt6-tools
   docs no
-  checksum ab091652ad50d50ac1d803bf7b51f7e862ca15655e800eb4dded6c90c2fe6100
+  checksum 36d6b78b9d4d5edbd1cd08f4c0998997d6b799a98c2b5bb3c871eb5be00f2097
 end
 
 pkg kcolorscheme
@@ -433,7 +433,7 @@ pkg kcolorscheme
   depends kconfig kguiaddons ki18n qt6-base
   make qt6-tools
   docs no
-  checksum 10b8de3db3de7f9e38c9c83fb8187c3d23ea0fa8a94a59c4ac4d27102c81a116
+  checksum 06d031f996e04e7e5e4965543f7fad3d4cf9c5682578f5c4e266d585fa0967b4
 end
 
 pkg kcompletion
@@ -444,7 +444,7 @@ pkg kcompletion
   depends kcodecs kconfig kwidgetsaddons qt6-base
   make qt6-tools
   docs no
-  checksum da6c82d1225db1663347c2a9f73cf98c31651add0f4360521fd2067e8d1d98d5
+  checksum d8a7f4baefaa757ac7d6b37a8c96d757109db3efaa5dd995bf0dc9a3e5567415
 end
 
 pkg kconfig
@@ -455,7 +455,7 @@ pkg kconfig
   depends qt6-base qt6-declarative
   make qt6-tools
   docs no
-  checksum 94ad0cca8955240827b7557572bf2587e25c9fad2e29f28fdf9e4a1917690b8e
+  checksum b26c95bfc045ebd27152b115ae586dad857184ef4a5228477bc7f13eb1fff159
 end
 
 pkg kconfigwidgets
@@ -466,7 +466,7 @@ pkg kconfigwidgets
   depends kauth kcodecs kcolorscheme kconfig kcoreaddons kguiaddons ki18n kwidgetsaddons qt6-base
   make qt6-tools
   docs optional
-  checksum 62d4c86e3daaa7595d6a89b00ebadc065f320e632e5b86ea0fa9a810e5ac0a7a
+  checksum b7bfab28b77d2729b142a0a071c65bbbeeffc855ea2b93617d1bf8a616627c69
 end
 
 pkg kcoreaddons
@@ -478,7 +478,7 @@ pkg kcoreaddons
   make python qt6-tools
   run breeze-icons shared-mime-info
   docs no
-  checksum 4374a804cb8aa701a816e8b77ac78ba99b705fa2007aebd7d3fdbce78e431d54
+  checksum ffa781f7d97b222a168655fee0248c806a2720b1e87ba1c89f9105b070616552
 end
 
 pkg kcrash
@@ -490,7 +490,7 @@ pkg kcrash
   make qt6-tools
   x11 WITH_X11
   docs no
-  checksum cc085ed592bd4abf7033182cd017b1018d174555cd59c1527a139809b11f244c
+  checksum 54eddb408c0c1bf02d7b088ec256717f42b141b205bb424ab545dbbe9a62940e
 end
 
 pkg kdbusaddons
@@ -503,7 +503,7 @@ pkg kdbusaddons
   run shared-mime-info
   x11 WITH_X11
   docs no
-  checksum d3be2d829605c54cf582e255abb84fb6e220986865bb1c194222d9d81637ad2f
+  checksum 501e346179d036a943c6aff917d04cfca75e850640a313b308961f14c0535da3
 end
 
 pkg kdeclarative
@@ -515,7 +515,7 @@ pkg kdeclarative
   make qt6-tools
   args -DBUILD_EXAMPLES=OFF
   docs no
-  checksum a888007e54b3c31ac1bb16708eab19909d6be1859a372fc983305ad7d5796484
+  checksum b5108d2c3bbc707ebd22dd6d7c34e78a9a28c6bd1f17aeaf80abc085bc570e3d
 end
 
 pkg kded
@@ -525,7 +525,7 @@ pkg kded
   license CC0-1.0, LGPL-2.0-only, LGPL-2.0-or-later
   depends kconfig kcoreaddons kcrash kdbusaddons kservice qt6-base
   docs optional
-  checksum f00659cbe8e72b28c362e7b85aebd6fb63e33d6608db5c78d2f5c0077166eb31
+  checksum 32c9506338f8aeebea727d7d98271b8dec9e8e1653cd436575c35a2040217345
 end
 
 pkg kdesu
@@ -536,7 +536,7 @@ pkg kdesu
   depends kconfig kcoreaddons ki18n kpty kservice qt6-base
   make qt6-tools
   docs no
-  checksum 0ed868ced319ee84dfa0928071a5cd1ff4826ad2848d6d0669b45fde082e759b
+  checksum 4b3681b8692c9b4ea20b43947f4e42e2a1dfa3dba384db70232d46958f172aee
 end
 
 pkg kdoctools
@@ -548,7 +548,7 @@ pkg kdoctools
   make docbook-xml docbook-xsl libxslt perl perl-uri qt6-tools
   run docbook-xml docbook-xsl
   docs no
-  checksum dec9045cc2955c754643bb047f16f37d9ba735a29776520cf519751b0f283b62
+  checksum 7e90d603e119cef68c6b0c9b5e9bd583fc6217d911131e39f45946d636586064
 end
 
 pkg kfilemetadata
@@ -559,7 +559,7 @@ pkg kfilemetadata
   depends attr ffmpeg karchive kcodecs kconfig kcoreaddons ki18n qt6-base
   make qt6-tools
   docs no
-  checksum 77bed4377abc96fdd5d451c47ad1ae10610a2efb2198d2a2b52e2873a132b74e
+  checksum 1f98dc1a0528a4cf7099560041b7719a33027deab18cd4fb2f1c7d35ccb6fd78
 end
 
 pkg kglobalaccel
@@ -571,7 +571,7 @@ pkg kglobalaccel
   make qt6-tools
   x11 WITH_X11
   docs no
-  checksum 1d16e73fabcad1248835465ae817d2f2c8531b52a594c3d79ffb88fc4640a5cf
+  checksum 057ff8231f7566765810cf2df88ccf2e6ada92039da71884a05a183e71824e8e
 end
 
 pkg kguiaddons
@@ -583,7 +583,7 @@ pkg kguiaddons
   make plasma-wayland-protocols python qt6-tools wayland-protocols
   x11 WITH_X11
   docs no
-  checksum 2e8094ae19e151536f698d6f7c5f1275242ed9867484dce2c21d800630b5a1f6
+  checksum 82e38de919f0ad163055929425898d013a618c35a8c8c76cb5fc776ea0047c4b
 end
 
 pkg kholidays
@@ -594,7 +594,7 @@ pkg kholidays
   depends qt6-base qt6-declarative
   make bison flex qt6-tools
   docs no
-  checksum ff3411d0ff417fa88cf7121d6524ff10c1c7d489ee76a8622fccef73e234b851
+  checksum cd589cd598be0a849ee561c4d6f17485857579e07ce0ef90fa730d1dbc8a5433
 end
 
 pkg ki18n
@@ -606,19 +606,19 @@ pkg ki18n
   make python qt6-tools
   run iso-codes
   docs no
-  checksum 5ad75f5908529e14e3973b0957ce9bb747d773673e8be68e20c4c9c11824bab7
+  checksum b3a4d61dec29b2dd939bd979cd7dcb9eaf27acdf0801582a414512e255779b49
 end
 
 pkg kiconthemes
   set frameworks
   home https://invent.kde.org/frameworks/kiconthemes
   desc Support for icon themes
-  license CC0-1.0, GPL-2.0-only, GPL-3.0-only, LGPL-2.0-only, LGPL-2.0-or-later, LGPL-2.1-only, LGPL-3.0-only
+  license BSD-3-Clause, CC0-1.0, GPL-2.0-only, GPL-3.0-only, LGPL-2.0-only, LGPL-2.0-or-later, LGPL-2.1-only, LGPL-3.0-only
   depends karchive kcolorscheme kconfigwidgets kcoreaddons ki18n kitemviews kwidgetsaddons qt6-base qt6-declarative qt6-svg
   make qt6-tools
   run breeze-icons
   docs no
-  checksum 6f0b277d834e4a3b6de3a141d5f44003192d81c9a4a563c7ad35eac9b3084d48
+  checksum 14f1ef3bcafe2ded868e59decaa7939f705c4a8f9abb7027025ead5bfb1ac9bd
 end
 
 pkg kidletime
@@ -630,7 +630,7 @@ pkg kidletime
   make plasma-wayland-protocols qt6-tools wayland-protocols
   x11 WITH_X11
   docs no
-  checksum 7fe3de0192934629fde287e0dcc7b4bebecf70539fc4b4faabd0ef43cfb8e3f1
+  checksum c6782467d502a28fdddfdf0a3d409eede1becba5c7f817a116ab7a663695f142
 end
 
 pkg kimageformats
@@ -641,7 +641,7 @@ pkg kimageformats
   depends karchive qt6-base
   args -DKIMAGEFORMATS_JXL=OFF -DKIMAGEFORMATS_JP2=OFF -DKIMAGEFORMATS_HEIF=OFF
   docs no
-  checksum dd6e61d33dcf4441428a73cc644fce4c28ba1bc6f20d5b6c47392db3880e9608
+  checksum 4781b2923f340dcfbd2fe497bec31f4739c5e62bd902ff3e00dbcb9624c04b6e
 end
 
 pkg kio
@@ -653,7 +653,7 @@ pkg kio
   make libxslt qt6-tools
   x11 WITH_X11
   docs optional
-  checksum fd1dec2603ddf44c0e575a0566245e92e8eb3db054383b030282ed0428d2a961
+  checksum 33b44c0ed8c3c7513c47777b1de4f5b30904a521acdb9e1108361451a0e98500
 end
 
 pkg kirigami
@@ -665,7 +665,7 @@ pkg kirigami
   make qt6-tools
   args -DBUILD_EXAMPLES=OFF
   docs no
-  checksum 131804436a68c4a54b445c12a5980fe90421b8756b4ae99e4d80d9da940b4a6f
+  checksum 81d8f08984265afb172b4a8c8acd2b71ab143d968a4dce6d18f288eedd6bf4f3
 end
 
 pkg kitemmodels
@@ -676,7 +676,7 @@ pkg kitemmodels
   depends qt6-base qt6-declarative
   make qt6-tools
   docs no
-  checksum 135535795d05f337a2d26beab68558704ca25fbdec08809a7bde18ac9a7a5435
+  checksum 7457d2fa5cd8d8f73adbbeb3339240a9d513760419c976c6c0d03b09363e2945
 end
 
 pkg kitemviews
@@ -687,7 +687,7 @@ pkg kitemviews
   depends qt6-base
   make qt6-tools
   docs no
-  checksum 6714d6129e772b21076d62981ff34393e74f94cce52099e0e5ed94d507e7708e
+  checksum 36a5e028c8afaf9f176ca9f5e3a301fc1b7f75e7bf6ce338694671e298039a4a
 end
 
 pkg kjobwidgets
@@ -699,7 +699,7 @@ pkg kjobwidgets
   make python qt6-tools
   x11 WITH_X11
   docs no
-  checksum f7be7068a3a708975fa8aa6a06fdf4e85c6f8941461a0e4ef86c60f7f3a1fcbe
+  checksum 6b798c4e7e7acfdd88618914519a25a132d2f18d58b759b78aaedb831f6da7a0
 end
 
 pkg kmime
@@ -710,7 +710,7 @@ pkg kmime
   depends kcodecs qt6-base
   make qt6-tools
   docs no
-  checksum cf066ed613a5f7a988ad210aca4daab71b159f5cb432c570dec14b1908c94af7
+  checksum 0d7f58c16a24de06ec51db106b01369f332728dc4b90ef8f849b6eca790af80b
 end
 
 pkg knewstuff
@@ -721,7 +721,7 @@ pkg knewstuff
   depends attica karchive kcompletion kconfig kcoreaddons ki18n kiconthemes kio kitemviews kpackage kservice ktextwidgets kwidgetsaddons kxmlgui qt6-base qt6-declarative
   make qt6-tools
   docs no
-  checksum 1e3ee77e4f657ae41ed7f5642a9373fc45d8bd08f682aed4bc27384cee3e45b1
+  checksum 096d4387a35fd6e765229f290a11fd0c1bec596a72bae529734e7a57db672a6b
 end
 
 pkg knotifications
@@ -732,7 +732,7 @@ pkg knotifications
   depends kconfig kcoreaddons kwindowsystem libcanberra qt6-base qt6-declarative
   make python qt6-tools
   docs no
-  checksum ec46d68aa367c340256419fa84463044dfd3b11dbb2a3d1b02314ba8f0b6f0d1
+  checksum c9d36507ffad1f774b95e526d299ea560f05f0e29f96f26fad2273cfb9077b45
 end
 
 pkg knotifyconfig
@@ -743,7 +743,7 @@ pkg knotifyconfig
   depends kcompletion kconfig ki18n kio qt6-base qt6-multimedia
   make qt6-tools
   docs no
-  checksum 256ad9525707b33b0863c75bc98d363ff98df514153a52c8a5a134355f0f0643
+  checksum db7a9cfccfaad4da396255767b5f0c3ca678d2f597f0ca60cc90a8c1605b5068
 end
 
 pkg kpackage
@@ -754,7 +754,7 @@ pkg kpackage
   depends karchive kcoreaddons ki18n qt6-base
   make qt6-tools
   docs optional
-  checksum 33773059617d3392dde7ab1d4c9a7a8d9f00f6c0713cae499976d995930d8246
+  checksum 0d5ff579b620d5e68893bd5de127dcd5251befc818ff43c562ac3adb5f9a00c6
 end
 
 pkg kparts
@@ -765,7 +765,7 @@ pkg kparts
   depends kconfig kcoreaddons ki18n kiconthemes kio kjobwidgets kservice ktextwidgets kwidgetsaddons kxmlgui qt6-base
   make qt6-tools
   docs no
-  checksum 6b187ada481ab14f0784139764c1bbed8f8267aa7fae926d237828ab41b6ebb3
+  checksum 34cda411951e76ece9e5ab2b4f9c8ef0541ee63ca4c17226d607773d2367768e
 end
 
 pkg kplotting
@@ -776,7 +776,7 @@ pkg kplotting
   depends qt6-base
   make qt6-tools
   docs no
-  checksum 8a8c0f1c85f4d8d59db44e8ccc80a255ac371f6ef0b7f580d8a19e2c21fc52a8
+  checksum 2d637c8d3a5c6721d9038522ad0afad4f633b849f097fbbe408c5dc685c2feba
 end
 
 pkg kpty
@@ -787,7 +787,7 @@ pkg kpty
   depends kcoreaddons ki18n qt6-base
   make qt6-tools
   docs no
-  checksum ef905d2078068f4b71d9927f43e6fb144416da833ccdd8c6aeceea35c3d55c31
+  checksum 0df43b4eeaa237b9a92652cb22377a5ac88349f2c85496a57aca14eddd40a00f
 end
 
 pkg kquickcharts
@@ -798,7 +798,7 @@ pkg kquickcharts
   depends qt6-base qt6-declarative qt6-shadertools
   make qt6-tools
   docs no
-  checksum 2ee84d24d799a9c177f80df549313028e9ff3c8b6d6d9b7434c4eea7ecbc6124
+  checksum cfb0905e3e5843cc9d58f67f5756bfcb71db3432f7d24948fc12170b90a28314
 end
 
 pkg krunner
@@ -809,7 +809,7 @@ pkg krunner
   depends kconfig kcoreaddons ki18n kio kitemmodels kservice kwindowsystem qt6-base threadweaver
   make qt6-tools
   docs no
-  checksum 373986b8334c1950bac5fe1e13317f0d764ee9089cf060bade6d92b31def02d7
+  checksum a7411e30e0d0829dcff5f1afc2b7aa0e231bf905530b92f93f180033d4d8f53d
 end
 
 pkg kservice
@@ -820,7 +820,7 @@ pkg kservice
   depends kconfig kcoreaddons kcrash kdbusaddons ki18n qt6-base
   make bison flex qt6-tools
   docs optional
-  checksum e9c24fe5066e0b34bfb808a1c37eb6d8dbcc3d778fe0b925b63c5d0e353309ce
+  checksum 8eaee0cc91930ba796b8e2ddb9435bea4eef8a8ac8e68de7e1e6fd0dbc99fcba
 end
 
 pkg kstatusnotifieritem
@@ -832,7 +832,7 @@ pkg kstatusnotifieritem
   make python qt6-tools
   x11 !WITHOUT_X11
   docs no
-  checksum 4f1003b6b3ef62770dff9697e0613382d56624c65dfadc2a932cc9141d927cff
+  checksum b8c00a5c70d91e6ae3c0def5a0bc7b48be53538850d6625fdd6f8df9fd64f01e
 end
 
 pkg ksvg
@@ -843,7 +843,7 @@ pkg ksvg
   depends karchive kcolorscheme kconfig kcoreaddons kguiaddons kirigami qt6-base qt6-declarative qt6-svg
   make qt6-tools
   docs no
-  checksum 35569fb7dbd686e9e3f26de996620611c6340940532f51125f9db681a8350cca
+  checksum 0e4152d1e6929e3742213d67222c878aa55e1b9112ebb84c995fcdcc5de10a3a
 end
 
 pkg ktexteditor
@@ -854,7 +854,7 @@ pkg ktexteditor
   depends karchive kauth kcolorscheme kconfig kguiaddons ki18n kiconthemes kio kparts qt6-base qt6-declarative qt6-speech sonnet syntax-highlighting
   make qt6-tools
   docs no
-  checksum 0818205ec3c49fec21a5b7717065b85865571d0e75bdf82c5f865202cf22b0d2
+  checksum 2fc1ac72c373ffed6d484568ae5c2f432f56df1dce10cef6377f7556553c7729
 end
 
 pkg ktexttemplate
@@ -865,7 +865,7 @@ pkg ktexttemplate
   depends qt6-base
   make qt6-tools
   docs no
-  checksum a13fdb6e73ca7e4356ccdc1e884d728498a9bbd9ccf0dc5d212a16822e0f5ee0
+  checksum 20a6792978c40ce1f4752492ac0f5a1f8fef746acaebaaa93d1a4ab69653ae0f
 end
 
 pkg ktextwidgets
@@ -876,7 +876,7 @@ pkg ktextwidgets
   depends kcompletion kconfig kconfigwidgets ki18n kiconthemes kservice kwidgetsaddons qt6-base qt6-speech sonnet
   make qt6-tools
   docs no
-  checksum 773cd91790e2b2f1cafb2b4f75e593f6e53b5db9d8598dd638123ec28a2f868e
+  checksum 6dea843c10c4a73f9749de368f2a8d086919f00e89bf6b2a00cb278b1f1c10c4
 end
 
 pkg kunitconversion
@@ -887,7 +887,7 @@ pkg kunitconversion
   depends ki18n qt6-base
   make python qt6-tools
   docs no
-  checksum 2c44bc7e56a5a830905c7cd9a990a100b4a537b182338d35aa504d2bd570221f
+  checksum d13ec2ba2cc27740755e2420f44af63e661209f8b4ac85ae4024d013074bf147
 end
 
 pkg kuserfeedback
@@ -898,7 +898,7 @@ pkg kuserfeedback
   depends qt6-base qt6-declarative qt6-svg
   make qt6-tools
   docs no
-  checksum d8c0e6f748af0113d626bd0262c4dbb263ccaea08cc76fbfd6fab75edfd5255e
+  checksum 2f10c34eea84e7221f4af126fe75c08ea9de2385bcf40c3925c387ff26a9ecbd
 end
 
 pkg kwallet
@@ -910,7 +910,7 @@ pkg kwallet
   make qt6-tools
   x11 WITH_X11
   docs optional
-  checksum b46a07013c7ba8b5dbc8a64e69b996e2d4420a162460d2e672f5019c2f40d8ec
+  checksum 2c5031fb15262bc9743906f8665d99b8c9b89644f64c1f02d8393370132e652a
 end
 
 pkg kwidgetsaddons
@@ -921,7 +921,7 @@ pkg kwidgetsaddons
   depends qt6-base
   make python qt6-tools
   docs no
-  checksum 464652de2207890cb66de1ada309f8370f2dd654c2a80d0a384b6f1569b8776e
+  checksum fb7feb613dd4f5b7b82eb3b25ba5a056c7a3cdbb61469afe07552fce4ce6e588
 end
 
 pkg kwindowsystem
@@ -933,7 +933,7 @@ pkg kwindowsystem
   make plasma-wayland-protocols qt6-tools wayland-protocols
   x11 KWINDOWSYSTEM_X11
   docs no
-  checksum 28af1dc1b305aefc61a01f5b2080da84857a203400cc9a2f679db950284c1b5e
+  checksum ec96194c18a57c96c5acd0c71befc0447b43ab7d063d65010becfc8c25b54491
 end
 
 pkg kxmlgui
@@ -944,7 +944,7 @@ pkg kxmlgui
   depends attica kconfig kconfigwidgets kcoreaddons kglobalaccel kguiaddons ki18n kiconthemes kitemviews ktextwidgets kwidgetsaddons qt6-base
   make python qt6-tools
   docs no
-  checksum a8d837d567912d9875fcb1b9a5cb0bfa1bf2bd6e16f0d49bfd88f11b917fcfb6
+  checksum d380ba415a4ffd211005280bc6cf76d196a70889f700bd3c7cdc865774e336c6
 end
 
 pkg prison
@@ -955,7 +955,7 @@ pkg prison
   depends qrencode qt6-base qt6-declarative qt6-multimedia zxing-cpp
   make qt6-tools
   docs no
-  checksum 621cc74c4612f5a7f5135c9f6a27f05cad8804b67c2bc982c0380be64d991c6c
+  checksum 82e837ec4300b79443e63b460bcd249fcc58c0ed703ecaa0624e3f9f3abb3032
 end
 
 pkg purpose
@@ -965,7 +965,7 @@ pkg purpose
   license CC0-1.0, GPL-2.0-or-later, LGPL-2.0-or-later, LGPL-2.1-or-later
   depends kcmutils kconfig kcoreaddons ki18n kio kirigami kitemmodels knotifications kservice prison qt6-base qt6-declarative
   docs no
-  checksum a79a742de3f16d8085bd6aa68c43da8cf7e6e59ba72615efa1194f31e068509c
+  checksum 2a11820cb5edb7d0a5818f56ec62fded6c8b26d59196021e7a6b632dca364455
 end
 
 pkg qqc2-desktop-style
@@ -975,7 +975,7 @@ pkg qqc2-desktop-style
   license CC0-1.0, GPL-2.0-only, GPL-2.0-or-later, GPL-3.0-only, LGPL-2.0-or-later, LGPL-2.1-or-later, LGPL-3.0-only
   depends kconfig kconfigwidgets kiconthemes kirigami qt6-base qt6-declarative sonnet
   docs no
-  checksum 6d23c17ae11bda789879978ea2d4cd915e6cb118e481926ebf313746aaea753f
+  checksum 036bbbe9a21269c4bb659ced0842f9b697f55f6814ec67deb48666231f92f338
 end
 
 pkg solid
@@ -986,7 +986,7 @@ pkg solid
   depends libudev-zero qt6-base util-linux
   make bison flex qt6-tools
   docs no
-  checksum b6ad2f2641eec7649b0a056091bb6429058d3b693e920483c3ae2d65edf7c59c
+  checksum e3902997e313110ab79c9eefd33889721d7743e3d6f7b075f166e0fbd68fce58
 end
 
 pkg sonnet
@@ -997,7 +997,7 @@ pkg sonnet
   depends qt6-base qt6-declarative zlib
   make qt6-tools
   docs no
-  checksum 4dc0f52e584d51422386de5a559a882259507dfd93df814fd44186c57395bc9e
+  checksum 681b3066466fe13c54f24eb00ff6e46cbf27623306addc5522401a6fca424da8
 end
 
 pkg syntax-highlighting
@@ -1008,7 +1008,7 @@ pkg syntax-highlighting
   depends qt6-base qt6-declarative
   make perl qt6-tools
   docs no
-  checksum 641317da91f85a8f62335624075343351735010286c12048149608ecebb91115
+  checksum 61105db0a09a23b0a05d200ed81f1b2fbfb2a2a62398a5aeb7d16c411c2b1ac2
 end
 
 pkg threadweaver
@@ -1019,7 +1019,7 @@ pkg threadweaver
   depends qt6-base qt6-declarative
   make qt6-tools
   docs no
-  checksum 61f9046785b4035ac7a65239388c9d2e7df9671e2078f8275cdfd49ce061e30a
+  checksum 32e7ad34045abd34aa5f1f94e969ba6feeb6ee6daf37656c474cc9339b554ef6
 end
 
 
@@ -1033,7 +1033,7 @@ pkg aurorae
   depends kcmutils kcolorscheme kconfig kcoreaddons kdecoration ki18n knewstuff kpackage ksvg qt6-base qt6-declarative
   make qt6-tools
   docs no
-  checksum 26870caf06859dd8df990be4e399d29ee64b3a3b4aba8166ffe048b4d81c878e
+  checksum 461063280b93cdd023023237cd57fc96e1fc3fb8264db2b46e0342b4fc2fec01
 end
 
 pkg breeze
@@ -1044,7 +1044,7 @@ pkg breeze
   depends frameworkintegration kcmutils kcolorscheme kconfig kcoreaddons kdecoration kguiaddons ki18n kiconthemes kwindowsystem qt6-base qt6-declarative qt6-svg
   args -DBUILD_QT5=OFF
   docs no
-  checksum 2fdedf342e4d951207c9c1d01923cd8a88156c04494b65a45b08f4c3950bc732
+  checksum 22f8448c8d7aba100494e5f911815ff0c4e5270066acb7c9caf0d53a226260da
 end
 
 pkg breeze-gtk
@@ -1055,7 +1055,7 @@ pkg breeze-gtk
   depends breeze
   make python python-cairo sassc
   docs no
-  checksum 7cf103a399399698c3972f54b89e3a4ec1084f3ae387a476755b3d4b722a0d76
+  checksum 9226b248c8a296ed6c09a62277b0c32456af3136fb88b452fa785fc32f970111
 end
 
 pkg flatpak-kcm
@@ -1066,7 +1066,7 @@ pkg flatpak-kcm
   depends kcmutils kconfig kcoreaddons kdeclarative ki18n kitemmodels kservice qt6-declarative qt6-svg
   run flatpak
   docs no
-  checksum 0909f38bfc598d7b1ab93a5dade406ad572135f365de1badbb34d53837379315
+  checksum 1fd8da1ed47c84cdc9bda6106c592a7bacd7e6b19acdb9a6f2acc87ffc12fc8d
 end
 
 pkg kactivitymanagerd
@@ -1077,7 +1077,7 @@ pkg kactivitymanagerd
   depends kconfig kcoreaddons kcrash kdbusaddons kglobalaccel ki18n kio kwindowsystem kxmlgui qt6-base
   make boost-headers
   docs no
-  checksum 7e334ea309bc58dc61fc575de1342a70bb1159cf63daad46a13271b27acee185
+  checksum cc6629eef323e64df666ae4ccaa9861a8aec8154fcfd17c233d1cc52035b4c30
 end
 
 pkg kde-cli-tools
@@ -1088,7 +1088,7 @@ pkg kde-cli-tools
   depends kcmutils kconfig kcoreaddons kdeclarative kdesu ki18n kiconthemes kio kparts kservice kwindowsystem plasma-activities qt6-base qt6-svg
   x11 WITH_X11
   docs required
-  checksum 73b8e20a18d467923a6a6b76c3cb1196eb70b26480d5fd0ce34a24f0e94408c6
+  checksum d6a4bb4bb1d1634eca44d54415e509be49967fd4c6f5dd8af054145f5050100f
 end
 
 pkg kde-gtk-config
@@ -1099,7 +1099,7 @@ pkg kde-gtk-config
   depends glib gsettings-desktop-schemas gtk3 karchive kcmutils kcolorscheme kconfig kconfigwidgets kcoreaddons kdbusaddons kdecoration kguiaddons ki18n kiconthemes kio knewstuff kwindowsystem qt6-base qt6-svg
   make sassc
   docs no
-  checksum eceadb01c5ebfd6738cff1ba958274af445d8c091b11aca22872e01f451c69ef
+  checksum b831b7ca70932d8012cb4f274b90e4e1bf706c3e0966d8b5803c9790dbd6ad00
 end
 
 pkg kdecoration
@@ -1109,7 +1109,7 @@ pkg kdecoration
   license CC0-1.0, LGPL-2.1-only, LGPL-3.0-only
   depends kcoreaddons ki18n qt6-base
   docs no
-  checksum 48be5520d5e9b901b2e8a2d6f60f40824e8f1e6560e5c136acca61621c1a23b6
+  checksum 42c1b2481830023de92f5c52a4c89d2878fcd1c8f26bc367cb44af0f59e8c3cf
 end
 
 pkg kdeplasma-addons
@@ -1121,7 +1121,7 @@ pkg kdeplasma-addons
   make corrosion rust
   docs no
   network yes
-  checksum 035b2b0f467b852a01af803934e0249f51d1eddf1275bfcfd167e964965c6718
+  checksum b4a572ca573d7a4c0371e74742e832ca7819a765dff69c739f86f59cc26dad74
 end
 
 pkg kglobalacceld
@@ -1132,7 +1132,7 @@ pkg kglobalacceld
   depends kconfig kcoreaddons kcrash kdbusaddons kglobalaccel kio kjobwidgets knotifications kservice qt6-base xcb-util-keysyms
   make qt6-tools
   docs no
-  checksum 01a954e9e3a53394ca6335a4cac1f89960c356913884a51c0772fe2c60ad7694
+  checksum e066855d5fa55029e266571a77cccc66bed0d3c205eab1cff0facd4c96a892b3
 end
 
 pkg kinfocenter
@@ -1142,7 +1142,7 @@ pkg kinfocenter
   license BSD-2-Clause, BSD-3-Clause, CC0-1.0, FSFAP, GPL-2.0-only, GPL-2.0-or-later, GPL-3.0-only, LGPL-2.1-or-later, LGPL-3.0-only
   depends kauth kcmutils kcompletion kconfig kconfigwidgets kcoreaddons kcrash kdbusaddons kdeclarative ki18n kiconthemes kio kpackage kservice kwayland kwidgetsaddons kwindowsystem kxmlgui libdisplay-info libdrm libudev-zero lm_sensors mesa qt6-base qt6-declarative solid
   docs required
-  checksum cf1043686a05ee88d91dffb156b3c1534e494e4bc01ef59d265a9d6a460f9b26
+  checksum a27193dc35aab7acbd883ceb0f8a94281600a7d466db8b446463d75baf8fe8b8
 end
 
 pkg kmenuedit
@@ -1152,7 +1152,7 @@ pkg kmenuedit
   license CC0-1.0, GPL-2.0-only, GPL-2.0-or-later
   depends kcrash kdbusaddons kglobalaccel ki18n kiconthemes kio kitemviews kwindowsystem kxmlgui qt6-base sonnet
   docs required
-  checksum 4f2c00a67ccdf2dc1aad010d2e04418dd544890e9fcd31b16efed08462c5c818
+  checksum 1516e913098fddfd3da6883656ac48a224a0942f4dcfc541b078bf3d90e505ae
 end
 
 pkg knighttime
@@ -1162,7 +1162,7 @@ pkg knighttime
   license BSD-3-Clause, CC0-1.0, GPL-2.0-only, GPL-3.0-only, LGPL-2.1-only, LGPL-3.0-only, MIT
   depends kconfig kcoreaddons kdbusaddons kholidays ki18n qt6-base qt6-positioning
   docs no
-  checksum 5bc0b6977051a3870bc6fd0b24570fecf52ec6c4e60e8e196865dfd3b74c7303
+  checksum 8dd7d2ace646eb0720b884ecc747912630dba3481b6146b0fb7909a16c6f0a22
 end
 
 pkg kpipewire
@@ -1173,7 +1173,7 @@ pkg kpipewire
   depends ffmpeg kcoreaddons ki18n kwayland libdrm libepoxy libva mesa pipewire qt6-base qt6-declarative qt6-wayland wayland
   make plasma-wayland-protocols
   docs no
-  checksum a4afe9b0628251caa9acdc0fff32343b6017c56a66e603e60a4a330d5c034909
+  checksum de8e644d1b37187473d3dc1b3eb431b311041aa0ee85d49097e1085d9419cbc8
 end
 
 pkg kscreen
@@ -1185,7 +1185,7 @@ pkg kscreen
   make wayland-protocols
   run hicolor-icon-theme
   docs no
-  checksum 093018d50e168d6e4d79cab9ef954f63474c871cd88354dd04c38055e3f6f8a6
+  checksum 67f51ee93070f05015b700ff547c35df400f1fa084946bfb1c26e8084bb5c273
 end
 
 pkg kscreenlocker
@@ -1195,7 +1195,7 @@ pkg kscreenlocker
   license BSD-3-Clause, CC0-1.0, GPL-2.0-only, GPL-2.0-or-later, GPL-3.0-only, LGPL-2.1-only, LGPL-3.0-only
   depends elogind kcmutils kcrash kdeclarative kglobalaccel ki18n kidletime kio knotifications ksvg ktextwidgets kwayland kwindowsystem kxmlgui layer-shell-qt libkscreen libplasma libseccomp linux-pam qt6-base qt6-declarative solid xcb-util-keysyms
   docs no
-  checksum 5e8316b6873a396d0bc774d493a00c91e9d7997c79bda2f33f01e1c456db5d0a
+  checksum 859339c065a34287d45d2756d9e8f9076e7968cf85707a04d1b44cb2a954de57
 end
 
 pkg ksshaskpass
@@ -1205,7 +1205,7 @@ pkg ksshaskpass
   license BSD-3-Clause, CC0-1.0, GPL-2.0-or-later
   depends kconfig kcoreaddons ki18n kwallet kwidgetsaddons qt6-base qtkeychain
   docs optional
-  checksum c7ea533fe04a99796d58315f4ee53503f8947311dc7256603842c0252fd62869
+  checksum 885a648aabf310f77488d85a5f68e64ed7166ebfeb59748972bc68b36cb190f2
 end
 
 pkg ksystemstats
@@ -1216,7 +1216,7 @@ pkg ksystemstats
   depends kcoreaddons kcrash kdbusaddons kio libcap libksysguard libnl libudev-zero lm_sensors qt6-base solid
   args -DWITH_NM=OFF
   docs no
-  checksum c5a5aefa561d65e826a008838597574ae47ab9cefd49d38a14a5f35541fcd360
+  checksum d70ac3ca7136bf7e7aa27c536d45ccc9e3cbd9c10793e6176ff57a4523e0bc5e
 end
 
 pkg kwallet-pam
@@ -1227,7 +1227,7 @@ pkg kwallet-pam
   depends kwallet libgcrypt linux-pam
   run socat
   docs no
-  checksum 27caa07385b124f43637eb533569ac6b4c2fe96ea4b1eba22b6bea377d0502e3
+  checksum 7f6539dca48ac941364bf849ee314993e3cfea294899bb0dc3e24dcf54f1c05c
 end
 
 pkg kwayland
@@ -1238,7 +1238,7 @@ pkg kwayland
   depends mesa qt6-base qt6-wayland wayland
   make plasma-wayland-protocols qt6-tools wayland-protocols
   docs no
-  checksum 9980393efc2ef80a68e9a30acc01327ca3ac704467d8001d330dc3a1d96c63e3
+  checksum 046e63452a6f6e995ad38bfa5f93d7ef5af7e0bedef046503dae7e9148b32394
 end
 
 pkg kwin
@@ -1251,7 +1251,7 @@ pkg kwin
   run hwdata xwayland
   x11 KWIN_BUILD_X11
   docs optional
-  checksum c50db9b66e292da276bac1296a96b747ed0c0e3f3fc7ae869006bd446c5a8254
+  checksum 4f1dc01817749a909f52bf846c7d7f99ba3a9148eff993dc7556095cac156060
 end
 
 pkg kwrited
@@ -1261,7 +1261,7 @@ pkg kwrited
   license CC0-1.0, GPL-2.0-or-later
   depends kcoreaddons kdbusaddons ki18n knotifications kpty qt6-base
   docs no
-  checksum 82ef66ee91933002f5b43a69748dd506e913d643ceab21bf585d16772508206b
+  checksum f095b879d7fb2d196efa546d816074e399fcdb43030226736888dad2e980aa4e
 end
 
 pkg layer-shell-qt
@@ -1272,7 +1272,7 @@ pkg layer-shell-qt
   depends libxkbcommon qt6-base qt6-declarative qt6-wayland wayland
   make wayland-protocols
   docs no
-  checksum faa022f2860660a4732c0fc667ba5ae92a68ecb9b03524c8da48a743e470f7e6
+  checksum 86578c2f2e8e9f74c8da81126a60b5d94763a7e4b58c74c372509201bd58e883
 end
 
 pkg libkscreen
@@ -1283,7 +1283,7 @@ pkg libkscreen
   depends kconfig kwayland qt6-base wayland
   make plasma-wayland-protocols qt6-tools
   docs no
-  checksum 5a72289babb7bbb92b34d2a2bf4b30c7e1737c1e1fcaf3430c8868faef548060
+  checksum 66acefbefc4a23d4a544a687d21a9a2e93668d64e266f22b4a2f8de5889950bb
 end
 
 pkg libksysguard
@@ -1294,7 +1294,7 @@ pkg libksysguard
   depends kauth kcompletion kconfig kconfigwidgets kcoreaddons kglobalaccel ki18n kiconthemes kio knewstuff kpackage kservice kwidgetsaddons kwindowsystem libcap libdrm libnl libplasma lm_sensors qt6-base qt6-declarative solid zlib
   make qt6-tools
   docs no
-  checksum 1e125280a4536587843a8ac69319f86fc90f63fd14dfb90e9eb30d5925d40f02
+  checksum 1f33ea5810488b051a7cc5e9f149bc49f749a9d3db900eb882b7c88d7ac7d4da
 end
 
 pkg libplasma
@@ -1305,7 +1305,7 @@ pkg libplasma
   depends karchive kcmutils kcolorscheme kconfig kconfigwidgets kcoreaddons kdbusaddons kdeclarative kglobalaccel kguiaddons ki18n kiconthemes kio kirigami knotifications kpackage kservice ksvg kwayland kwindowsystem kxmlgui mesa plasma-activities qt6-base qt6-declarative qt6-svg wayland
   make plasma-wayland-protocols qt6-tools wayland-protocols
   docs optional
-  checksum 8fe66a425acb9f81f21fd8c24c43b10d7bd24dfb548d4b7b56971208a336c4ea
+  checksum 42d70a2769ab7e45a2b5a012c82fccb230a5a5b8de30163c764fb7e3632763ef
 end
 
 pkg milou
@@ -1315,7 +1315,7 @@ pkg milou
   license CC0-1.0, GPL-2.0-only, GPL-2.0-or-later, GPL-3.0-only, LGPL-2.1-only, LGPL-3.0-only
   depends kconfig kcoreaddons kdeclarative ki18n kitemmodels krunner kservice ksvg libplasma qt6-base qt6-declarative
   docs no
-  checksum 16b9c679da5263703e721ea3a805313e83df8b1b115d71b3e9d64a77105078d3
+  checksum fee1e7e05e1cee73d4bb10350059d0ab3e293fde898aa2b5654324be87acd00c
 end
 
 pkg ocean-sound-theme
@@ -1325,7 +1325,7 @@ pkg ocean-sound-theme
   license BSD-2-Clause, CC-BY-SA-4.0, CC0-1.0
   make qt6-tools
   docs no
-  checksum 0bc7f43826af7551871da7e6e201a73a0489eaf25333aa426bdcce891c97b6c6
+  checksum 48c5d957ff62dfd127e22486e89ffe6552f7f25f57daf0e90b90cbdab40fd867
 end
 
 pkg plasma-activities
@@ -1336,7 +1336,7 @@ pkg plasma-activities
   depends kconfig kcoreaddons kwindowsystem qt6-base qt6-declarative
   make boost-headers qt6-tools
   docs no
-  checksum 5329275aae2d929eb7b98c0034e8e77e0ee2e92e5fef63d53661cbd2317764ec
+  checksum 72afbfb50d71b74c7b958061d6a9ba52f7eac29150cc3af6756c53679ba752fa
 end
 
 pkg plasma-activities-stats
@@ -1347,7 +1347,7 @@ pkg plasma-activities-stats
   depends kconfig kcoreaddons plasma-activities qt6-base qt6-declarative
   make boost-headers qt6-tools
   docs no
-  checksum 4d6a078ff1921b399e9f9b150e6cb8ca1c2797798e0b124fd4c02894a1de56b3
+  checksum 0b2d1294e31a6f6cc5adeace3647f90177d99ddac38752fc0b35ebcfadcd3925
 end
 
 pkg plasma-browser-integration
@@ -1357,7 +1357,7 @@ pkg plasma-browser-integration
   license CC0-1.0, GPL-2.0-or-later, GPL-3.0-or-later, MIT
   depends kconfig kcoreaddons kcrash kdbusaddons kfilemetadata ki18n kio kjobwidgets knotifications krunner kservice kstatusnotifieritem plasma-activities purpose qt6-base
   docs no
-  checksum e3e4c7912fda94fdee8002281529299104193657d709a4726ac067184387a47b
+  checksum 64971e8f08daa4102fe3b5758a42f1163bb95f132125f6384f7136e1de15001d
 end
 
 pkg plasma-desktop
@@ -1370,7 +1370,7 @@ pkg plasma-desktop
   run xdg-user-dirs xkeyboard-config
   args -DBUILD_KCM_TABLET=OFF
   docs required
-  checksum 12a6fd662d46a45f48644aea720b7663f1f8df658b22b4c4699f4cfe574f9ef0
+  checksum 3f1f11f781856112b5c6414c124b6b3ae8320257b84603311100401a83d25228
 end
 
 pkg plasma-integration
@@ -1384,7 +1384,7 @@ pkg plasma-integration
   args -DBUILD_QT5=OFF -DCMAKE_DISABLE_FIND_PACKAGE_FontHack=ON
   x11 WITH_X11
   docs no
-  checksum 59babdda87ad3088e144460b79509b6137432895d090f29c258fe9620314ae04
+  checksum 58550aaf77c773e4f696b2e5e60c872cdef7b134f2060f1cb0cb69354d5a44e0
 end
 
 pkg plasma-pa
@@ -1394,7 +1394,7 @@ pkg plasma-pa
   license BSD-3-Clause, CC0-1.0, GPL-2.0-only, GPL-3.0-only, LGPL-2.0-or-later, LGPL-2.1-only, LGPL-3.0-only
   depends glib kcmutils kconfig kcoreaddons kdbusaddons kdeclarative kglobalaccel ki18n knotifications kquickcharts kstatusnotifieritem ksvg libcanberra libplasma plasma-workspace pulseaudio pulseaudio-qt qt6-base qt6-declarative
   docs required
-  checksum 4479d223f2eccf7864869264cb793af7d5b4c67b8c187407a92b0190fff08c24
+  checksum 9ac23f90538774fdfa49a04267bd7a7f0b5b7ed589f66b9d0edd52dce3290168
 end
 
 pkg plasma-systemmonitor
@@ -1404,7 +1404,7 @@ pkg plasma-systemmonitor
   license BSD-3-Clause, CC0-1.0, GPL-2.0-only, GPL-3.0-only, LGPL-2.0-or-later, LGPL-2.1-only, LGPL-3.0-only, LGPL-3.0-or-later
   depends kconfig kcrash kdbusaddons kdeclarative kglobalaccel ki18n kio kitemmodels knewstuff kpackage kservice ksystemstats kwindowsystem libksysguard qt6-base qt6-declarative
   docs no
-  checksum 9f7978453282e7a0bd84c14c4fcc6c373d46785b67e5ccf00b99c6c6f7f1291a
+  checksum 334865178bd3d69e6a2fcd4c5b1338118f4b2802fdac89ed6c6bf6987a9cd478
 end
 
 pkg plasma-workspace
@@ -1418,7 +1418,7 @@ pkg plasma-workspace
   args -DBUILD_GEOTIMEZONED=OFF -DWITH_X11_SESSION=OFF -DINSTALL_SDDM_WAYLAND_SESSION=OFF
   x11 WITH_X11
   docs optional
-  checksum f0e1b866767aca7baeb760e0bfa25209d0a1501a748e04680dc75f7b46c36ed2
+  checksum 80281c9eb7d5951eb0a6d6d9223e3a3a75c5e85e96db0e9132a438926c5649b8
 end
 
 pkg plasma-workspace-wallpapers
@@ -1428,7 +1428,7 @@ pkg plasma-workspace-wallpapers
   license GPL-2.0-or-later
   make qt6-tools
   docs no
-  checksum f53a1137805cc8acf7c6896199240a4e31bebdf2d825ebe5c7958a2be8eb2234
+  checksum d9ead0f51a037cbfcce407805a6a7a152c587583756ec2d2b296963e6b7544c1
 end
 
 pkg plasma5support
@@ -1439,7 +1439,7 @@ pkg plasma5support
   depends kconfig kcoreaddons kguiaddons kholidays ki18n kidletime kio knotifications kpackage kservice kunitconversion kxmlgui libksysguard qt6-base qt6-declarative solid
   make qt6-tools
   docs no
-  checksum 6cb3710483d06c09d139ae76fb82d5a8a304123ab9b10c3e59c01b0c360a97dc
+  checksum 82a58c4d10cf789d6032ad03c654f8771b9922dafd85d2e55af9984ad67d08f6
 end
 
 pkg polkit-kde-agent-1
@@ -1449,7 +1449,7 @@ pkg polkit-kde-agent-1
   license CC0-1.0, GPL-2.0-or-later
   depends kcoreaddons kcrash kdbusaddons ki18n kiconthemes knotifications kwidgetsaddons kwindowsystem polkit-qt6 qt6-base qt6-declarative
   docs no
-  checksum 54d44f74fc12c87a8382ccebe85b3aec1bdceede2f0109a7216086e7bbde7c16
+  checksum 8446b8a35e06ada0a379bd7869e7e4a6dc93697193e7fe44748835799b4562d9
 end
 
 pkg powerdevil
@@ -1460,7 +1460,7 @@ pkg powerdevil
   depends kauth kcmutils kconfig kcrash kdbusaddons kglobalaccel ki18n kidletime kio kirigami kitemmodels knotifications knotifyconfig krunner kwayland kwindowsystem kxmlgui libcap libkscreen libplasma libudev-zero plasma-activities plasma-workspace qcoro qt6-base qt6-declarative solid wayland
   make plasma-wayland-protocols
   docs optional
-  checksum bebd23456d8494974a70bd77cc8ffcb7eca44d2d7d818673a27993c8093b00d1
+  checksum 8b23fb522e889543e094306756e972105f72bf3aeaad4b3dbfb481bd51167dc2
 end
 
 pkg qqc2-breeze-style
@@ -1470,7 +1470,7 @@ pkg qqc2-breeze-style
   license CC0-1.0, GPL-2.0-or-later, LGPL-2.0-or-later, LGPL-2.1-only, LGPL-3.0-only
   depends kcolorscheme kconfig kconfigwidgets kguiaddons kiconthemes kirigami kquickcharts qt6-base qt6-declarative
   docs no
-  checksum aa8514578b6aec42cbfe3619b0d5c271d785a337b04093663cb5ab8ec4b2fd2c
+  checksum 6456e7d0fa49b97ee5addc8eb2aca512ca07a1b834ecac167d1d7421c8fb8be1
 end
 
 pkg spectacle
@@ -1482,7 +1482,7 @@ pkg spectacle
   make plasma-wayland-protocols
   x11 WITH_X11
   docs optional
-  checksum 16397b87c1aef80524f3c31d070070f7eefe586a670075f699ebe513d6d57937
+  checksum 8b3aada3f404183bba4db89600f70a1708837906f97a1554f9dbb179458f7532
 end
 
 pkg systemsettings
@@ -1492,7 +1492,7 @@ pkg systemsettings
   license BSD-2-Clause, CC0-1.0, GPL-2.0-only, GPL-2.0-or-later, GPL-3.0-only, LGPL-2.0-only, LGPL-2.1-or-later
   depends kauth kcmutils kcolorscheme kconfig kcrash kdbusaddons kdeclarative kguiaddons ki18n kiconthemes kio kirigami kitemmodels kitemviews kjobwidgets kpackage krunner kservice kwidgetsaddons kwindowsystem kxmlgui plasma-activities plasma-activities-stats plasma-workspace qt6-base qt6-declarative
   docs optional
-  checksum 1389b9d47132fc013a9641385d5fd698da305f83447d41cd316f5d29ac51b7cc
+  checksum a8bcdd78519f0e0532fcff5dceed412bbfa3b1140dda1d85aaaea14b41bb78e0
 end
 
 pkg union
@@ -1504,7 +1504,7 @@ pkg union
   make qt6-shadertools
   args -DBUILD_INPUT_PLASMASVG=OFF -DBUILD_TOOLS=OFF -DBUILD_EXAMPLES=OFF
   docs no
-  checksum e6a62e4702c9b50aad9db2e05706c87c25956a5c72ffb6c6850f73f4c2a8fe19
+  checksum 24099d667c54bc76ed25cc214a84be55c60508c286223ef2b1662ff114593f42
 end
 
 pkg xdg-desktop-portal-kde
@@ -1516,7 +1516,7 @@ pkg xdg-desktop-portal-kde
   make plasma-wayland-protocols wayland-protocols
   run xdg-desktop-portal
   docs no
-  checksum bf736e9fb5b0f0022d0ad3c40a762c532c02557e4f9debce07deee2e652d8782
+  checksum 038bf118036ca6d364880909adc6391f711eb920decc1b700812843d55afa679
 end
 
 
@@ -1530,7 +1530,7 @@ pkg ark
   depends karchive kconfig kcrash kdbusaddons kfilemetadata ki18n kiconthemes kio kitemmodels kparts kpty kservice kwidgetsaddons kwindowsystem libarchive qt6-base xz zlib zstd
   run shared-mime-info
   docs required
-  checksum 8294b881c4a7657c6cc6c555d924e08c4eb635c48fb249acb7f7aab52ae3fc72
+  checksum 6c75f7fc27080a308e10fffa20a0e2e866dbb2e43412ce3c90b59c9286fe4b74
 end
 
 pkg baloo-widgets
@@ -1540,7 +1540,7 @@ pkg baloo-widgets
   license GPL-2.0-only, GPL-3.0-only, LGPL-2.0-only, LGPL-2.0-or-later, LGPL-2.1-only, LGPL-2.1-or-later, LGPL-3.0-only
   depends baloo kconfig kfilemetadata ki18n kio kservice qt6-base
   docs no
-  checksum 1cb88b8cfa08ef8d1c04f28bb702c026586ef404ebe70e134f920abcb584ea86
+  checksum 2bf68036e303040008e69e2c80aa0923d795180469f90536c0d65f33ad7b25b6
 end
 
 pkg dolphin
@@ -1550,7 +1550,7 @@ pkg dolphin
   license BSD-2-Clause, BSD-3-Clause, CC0-1.0, GPL-2.0-only, GPL-2.0-or-later, GPL-3.0-only, LGPL-2.0-only, LGPL-2.0-or-later, LGPL-2.1-only, LGPL-3.0-only, MIT
   depends baloo baloo-widgets kbookmarks kcmutils kcodecs kcolorscheme kcompletion kconfig kcoreaddons kcrash kdbusaddons kfilemetadata kguiaddons ki18n kiconthemes kio knewstuff knotifications kparts ktextwidgets kuserfeedback kwidgetsaddons kwindowsystem musl-fts plasma-activities qt6-base qt6-multimedia solid
   docs optional
-  checksum 73bd91f8a78ce8dee9c8a3f066e617705cd8b6477b1f8b90ff7a19c04c288155
+  checksum 3f064a9b2751e6414e9a715d78df13222e0a82c35839042846d8f703cf18b79c
 end
 
 pkg kate
@@ -1560,7 +1560,7 @@ pkg kate
   license CC0-1.0, GPL-2.0-or-later, LGPL-2.0-only, LGPL-2.0-or-later, MIT
   depends kconfig kcoreaddons kcrash kdbusaddons kguiaddons ki18n kiconthemes kio kitemmodels kjobwidgets knewstuff kparts ktexteditor kuserfeedback kwidgetsaddons kwindowsystem kxmlgui libplasma plasma-activities qt6-base qt6-declarative threadweaver
   docs optional
-  checksum 872740a29e6822a138bfc45bc70d83b9167e130014bc398f1c53c64d8307ff7d
+  checksum 48687163cee28edd4cdd8fd380f166383728be746189e21d30f39f94ad1d4d14
 end
 
 pkg kio-extras
@@ -1572,7 +1572,7 @@ pkg kio-extras
   run shared-mime-info
   args -DWITH_LIBPROXY=OFF
   docs required
-  checksum ae811d53e4d527dc11f1a2c7e9cb7a71c53db5997de4a98c742e6b814e52cf92
+  checksum c1cf965c0420561da00980645b5c79c728cf2aaac04db9cf22d466e66ed02d24
 end
 
 pkg konsole
@@ -1583,6 +1583,6 @@ pkg konsole
   depends icu kbookmarks kcompletion kconfig kconfigwidgets kcoreaddons kcrash kdbusaddons kglobalaccel kguiaddons ki18n kiconthemes kio knewstuff knotifications knotifyconfig kparts kpty kservice ktextwidgets kwidgetsaddons kwindowsystem kxmlgui ncurses qcoro qt6-base qt6-multimedia
   x11 WITH_X11
   docs optional
-  checksum ea4679a3eca75265ad5552adcf73dd1a9d6411a10940407f4134645bc1f9663c
+  checksum a26737853d47aa3c2a3326cbb766cb979ce5c56edd83d6320b2f166f2ac09b94
 end
 
